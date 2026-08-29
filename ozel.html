@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="tr" data-root=".">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Özel eklenti — QuvtyCraft</title>
+    <meta
+      name="description"
+      content="Paper 1.21 için isteğe özel eklenti. Teklif al, QuvtyCraft stiliyle yazılır."
+    />
+    <link rel="canonical" href="https://quvtycraft.com/ozel.html" />
+    <link rel="icon" href="./assets/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/site.css" />
+  </head>
+  <body data-page="custom">
+    <header class="site-header" data-header></header>
+    <main class="site-main">
+      <section class="hero">
+        <div class="wrap">
+          <p class="kicker" data-lang="tr">İsteğe özel</p>
+          <p class="kicker" data-lang="en" hidden>Made to order</p>
+          <h1 data-lang="tr">Sunucuna özel eklenti.</h1>
+          <h1 data-lang="en" hidden>A plugin for your server.</h1>
+          <p class="lede" data-lang="tr">
+            Katalogda yoksa yazarız. Paper 1.21, Java 21, QuvtyCraft paleti, TR/EN
+            dil, YAML config. Önce kısa brief, sonra sabit fiyat.
+          </p>
+          <p class="lede" data-lang="en" hidden>
+            If it is not in the catalog, we write it. Paper 1.21, Java 21,
+            QuvtyCraft palette, TR/EN, YAML config. Short brief first, then a
+            fixed price.
+          </p>
+          <div class="meta-row">
+            <div>
+              <strong><span data-lang="tr">başlangıç </span><span data-lang="en" hidden>from </span><span data-price="customFrom"></span></strong>
+              <span data-lang="tr">küçük iş (tek komut / menü)</span>
+              <span data-lang="en" hidden>small job (one command / menu)</span>
+            </div>
+            <div>
+              <strong>3–10 gün</strong>
+              <span data-lang="tr">tipik teslim, kapsama göre</span>
+              <span data-lang="en" hidden>typical delivery, depends on scope</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap grid">
+          <div>
+            <h2 data-lang="tr">Nasıl işler</h2>
+            <h2 data-lang="en" hidden>How it works</h2>
+            <ol class="steps">
+              <li>
+                <span data-lang="tr">Formu doldur: ne istiyorsun, Paper sürümü, Discord.</span>
+                <span data-lang="en" hidden>Fill the form: what you want, Paper version, Discord.</span>
+              </li>
+              <li>
+                <span data-lang="tr">1–2 gün içinde kapsam ve sabit fiyat yazılır. Beğenmezsen iş başlamaz.</span>
+                <span data-lang="en" hidden>Scope and a fixed price in 1–2 days. No work until you accept.</span>
+              </li>
+              <li>
+                <span data-lang="tr">Anlaşma sonrası %50 kapora. JAR + config + kısa belge teslim.</span>
+                <span data-lang="en" hidden>50% deposit after you accept. JAR + config + short docs on delivery.</span>
+              </li>
+              <li>
+                <span data-lang="tr">Teslimde kalan %50. Kaynak kodu teklifte ayrıca fiyatlanır.</span>
+                <span data-lang="en" hidden>Remaining 50% on delivery. Source is priced separately in the quote.</span>
+              </li>
+            </ol>
+            <h3 data-lang="tr">Yazarız</h3>
+            <h3 data-lang="en" hidden>We will write</h3>
+            <p data-lang="tr">Event, GUI, sıralama, görev, NPC/Citizens, PlaceholderAPI, Vault, SkyBlock köprüsü, mevcut Quvty eklentisine ek.</p>
+            <p data-lang="en" hidden>Events, GUIs, leaderboards, quests, NPC/Citizens, PlaceholderAPI, Vault, SkyBlock bridges, extras on existing Quvty plugins.</p>
+            <h3 style="margin-top:18px" data-lang="tr">Yazmayız</h3>
+            <h3 style="margin-top:18px" data-lang="en" hidden>We will not write</h3>
+            <p data-lang="tr">AFK bot, cracked, dupe, DDoS, hesap, anti-cheat bypass. Economy çekirdeği veya claim’i sıfırdan “her şeyi yapan” eklenti değil.</p>
+            <p data-lang="en" hidden>No AFK bots, cracked auth, dupes, DDoS, accounts, or anti-cheat bypass. Not a from-scratch economy core or a do-everything claim plugin.</p>
+          </div>
+          <div class="card">
+            <h3 data-lang="tr">Teklif iste</h3>
+            <h3 data-lang="en" hidden>Request a quote</h3>
+            <form class="form" id="ozel-form">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="contact">Discord</label>
+                  <input id="contact" name="contact" required placeholder="nick#0000 veya kullanıcı adı" autocomplete="nickname" />
+                </div>
+                <div class="field">
+                  <label for="paper">Paper</label>
+                  <input id="paper" name="paper" required placeholder="1.21.11" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="title" data-lang="tr">Eklenti adı / konu</label>
+                <label for="title" data-lang="en" hidden>Plugin name / topic</label>
+                <input id="title" name="title" required />
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="budget" data-lang="tr">Bütçe</label>
+                  <label for="budget" data-lang="en" hidden>Budget</label>
+                  <select id="budget" name="budget">
+                    <option value="$40–80">$40–80</option>
+                    <option value="$80–150" selected>$80–150</option>
+                    <option value="$150–300">$150–300</option>
+                    <option value="$300+">$300+</option>
+                    <option value="bilmiyorum">?</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="when" data-lang="tr">Ne zaman lazım</label>
+                  <label for="when" data-lang="en" hidden>When you need it</label>
+                  <select id="when" name="when">
+                    <option value="1 hafta">1 hafta / 1 week</option>
+                    <option value="2–3 hafta" selected>2–3 hafta / weeks</option>
+                    <option value="esnek">esnek / flexible</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="brief" data-lang="tr">Ne yapsın (oyuncu ne görür, admin ne ayarlar)</label>
+                <label for="brief" data-lang="en" hidden>What it should do (player view, admin config)</label>
+                <textarea id="brief" name="brief" required></textarea>
+              </div>
+              <button class="btn primary" type="submit">
+                <span data-lang="tr">E-posta ile gönder</span>
+                <span data-lang="en" hidden>Send via email</span>
+              </button>
+              <p class="notice" id="ozel-done" hidden style="margin-top:14px">
+                <span data-lang="tr">Mail uygulaması açıldı. Açılmazsa destek@quvtycraft.com adresine aynı metni yapıştır.</span>
+                <span data-lang="en" hidden>Your mail app should open. If it does not, paste the same text to destek@quvtycraft.com.</span>
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" data-footer></footer>
+    <script src="./assets/config.js"></script>
+    <script src="./assets/site.js"></script>
+  </body>
+</html>

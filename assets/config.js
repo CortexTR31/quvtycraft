@@ -13,5 +13,6 @@ window.QUVTY = {
     teslimat: 12.99,
     npcefekt: 6.99,
     bundle: 29.99,
+    customFrom: 40,
   },
 };

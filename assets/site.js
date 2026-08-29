@@ -10,6 +10,7 @@
   const T = {
     tr: {
       plugins: "Eklentiler",
+      custom: "Özel",
       pricing: "Fiyat",
       docs: "Belgeler",
       support: "Destek",
@@ -21,11 +22,12 @@
       privacy: "Gizlilik",
       paper: "Paper eklentileri",
       footAbout:
-        "Paper 1.21 sunucuları için eklenti stüdyosu. Pinata, istatistik, teslimat ve NPC efekt.",
+        "Paper 1.21 eklenti stüdyosu. Hazır katalog ve isteğe özel yazım.",
       copyright: "Tüm hakları saklıdır. Minecraft, Mojang Studios’a aittir.",
     },
     en: {
       plugins: "Plugins",
+      custom: "Custom",
       pricing: "Pricing",
       docs: "Docs",
       support: "Support",
@@ -37,7 +39,7 @@
       privacy: "Privacy",
       paper: "Paper plugins",
       footAbout:
-        "Plugin studio for Paper 1.21 servers. Pinata, stats, delivery races, NPC effects.",
+        "Paper 1.21 plugin studio. Catalog plugins and made-to-order work.",
       copyright: "All rights reserved. Minecraft is a trademark of Mojang Studios.",
     },
   };
@@ -100,6 +102,7 @@
         </a>
         <nav class="nav-links" data-links>
           <a data-nav="plugins" href="${href("eklentiler.html")}" data-i18n="plugins">Eklentiler</a>
+          <a data-nav="custom" href="${href("ozel.html")}" data-i18n="custom">Özel</a>
           <a data-nav="pricing" href="${href("fiyat.html")}" data-i18n="pricing">Fiyat</a>
           <a data-nav="docs" href="${href("belgeler.html")}" data-i18n="docs">Belgeler</a>
           <a data-nav="support" href="${href("destek.html")}" data-i18n="support">Destek</a>
@@ -147,6 +150,7 @@
             <a href="${href("eklenti/stats.html")}">QuvtyStats</a>
             <a href="${href("eklenti/teslimat.html")}">Teslimat</a>
             <a href="${href("eklenti/npc-efekt.html")}">NPC Efekt</a>
+            <a href="${href("ozel.html")}" data-i18n="custom"></a>
           </div>
           <div>
             <h3 data-i18n="support"></h3>
@@ -182,5 +186,32 @@
   if (window.QUVTY && (window.QUVTY.polymart || window.QUVTY.builtbybit)) {
     const n = document.getElementById("magaza-uyari");
     if (n) n.hidden = true;
+  }
+
+  const form = document.getElementById("ozel-form");
+  if (form) {
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(form).entries());
+      const mail = (window.QUVTY && window.QUVTY.email) || "destek@quvtycraft.com";
+      const subject = "Özel eklenti: " + (data.title || "teklif");
+      const body = [
+        "Discord / iletisim: " + (data.contact || "-"),
+        "Paper: " + (data.paper || "-"),
+        "Butce: " + (data.budget || "-"),
+        "Sure: " + (data.when || "-"),
+        "",
+        data.brief || "",
+      ].join("\n");
+      window.location.href =
+        "mailto:" +
+        encodeURIComponent(mail) +
+        "?subject=" +
+        encodeURIComponent(subject) +
+        "&body=" +
+        encodeURIComponent(body);
+      const done = document.getElementById("ozel-done");
+      if (done) done.hidden = false;
+    });
   }
 })();
