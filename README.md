@@ -25,3 +25,5 @@ SSL: GitHub otomatik (birkaç dakika–saat). E-posta: `destek@pluginpaketim.com
 ## Satışa açınca
 
 `assets/config.js`: polymart / builtbybit, discord, fiyatlar.
+
+Site yalnızca Türkçe.

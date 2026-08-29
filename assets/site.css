@@ -109,23 +109,6 @@ code, kbd, .mono {
   text-decoration: none;
 }
 .nav-actions { display: flex; align-items: center; gap: 8px; }
-.lang {
-  display: flex;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  overflow: hidden;
-}
-.lang button {
-  background: transparent;
-  color: var(--muted);
-  border: 0;
-  padding: 6px 10px;
-  font: inherit;
-  font-size: 12px;
-  font-weight: 600;
-  cursor: pointer;
-}
-.lang button.on { background: var(--accent-dim); color: var(--accent); }
 .menu-btn {
   display: none;
   background: transparent;
