@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr" data-root=".">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Belgeler — QuvtyCraft</title>
+    <meta name="description" content="Kurulum, komutlar ve bağımlılıklar. Paper 1.21 QuvtyCraft eklentileri." />
+    <link rel="canonical" href="https://quvtycraft.com/belgeler.html" />
+    <link rel="icon" href="./assets/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/site.css" />
+  </head>
+  <body data-page="docs">
+    <header class="site-header" data-header></header>
+    <main class="site-main">
+      <section class="hero">
+        <div class="wrap">
+          <p class="kicker">Docs</p>
+          <h1 data-lang="tr">Kurulum.</h1>
+          <h1 data-lang="en" hidden>Setup.</h1>
+          <p class="lede" data-lang="tr">JAR’ı plugins klasörüne at. /reload kullanma; sunucuyu restart et. Eski klasör adıyla yeni JAR karışmasın.</p>
+          <p class="lede" data-lang="en" hidden>Drop the JAR into plugins. Do not /reload; restart the server. Don’t mix old folder names with a new JAR.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap prose">
+          <h2 data-lang="tr">Gereksinimler</h2>
+          <h2 data-lang="en" hidden>Requirements</h2>
+          <ul>
+            <li>Paper 1.21.x · Java 21</li>
+            <li>NPC Efekt: Citizens</li>
+            <li data-lang="tr">İsteğe bağlı: Vault, LuckPerms, PlaceholderAPI, SuperiorSkyblock2, Votifier</li>
+            <li data-lang="en" hidden>Optional: Vault, LuckPerms, PlaceholderAPI, SuperiorSkyblock2, Votifier</li>
+          </ul>
+          <h2 data-lang="tr">Komutlar</h2>
+          <h2 data-lang="en" hidden>Commands</h2>
+        </div>
+        <div class="wrap">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Plugin</th>
+                  <th><span data-lang="tr">Komut</span><span data-lang="en" hidden>Command</span></th>
+                  <th><span data-lang="tr">Yetki</span><span data-lang="en" hidden>Permission</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>QuvtyPinata</td>
+                  <td class="mono">/pinata</td>
+                  <td class="mono">quvtypinata.use · .admin · .vur</td>
+                </tr>
+                <tr>
+                  <td>QuvtyStats</td>
+                  <td class="mono">/stats</td>
+                  <td class="mono">quvtystats.use · .others · .reload</td>
+                </tr>
+                <tr>
+                  <td>Teslimat</td>
+                  <td class="mono">/teslimat</td>
+                  <td class="mono">teslimat.use · teslimat.admin</td>
+                </tr>
+                <tr>
+                  <td>NPC Efekt</td>
+                  <td class="mono">/npcefekt</td>
+                  <td class="mono">quvtynpcefekt.kullan</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="sub" style="margin-top: 20px">
+            <a href="./eklenti/pinata.html">Pinata</a> ·
+            <a href="./eklenti/stats.html">Stats</a> ·
+            <a href="./eklenti/teslimat.html">Teslimat</a> ·
+            <a href="./eklenti/npc-efekt.html">NPC Efekt</a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" data-footer></footer>
+    <script src="./assets/config.js"></script>
+    <script src="./assets/site.js"></script>
+  </body>
+</html>

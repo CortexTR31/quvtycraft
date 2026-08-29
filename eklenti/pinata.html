@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr" data-root="..">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>QuvtyPinata — QuvtyCraft</title>
+    <meta name="description" content="Etkileşimli Pinata partisi. Kovala, vur, ödül. Paper 1.21." />
+    <link rel="canonical" href="https://quvtycraft.com/eklenti/pinata.html" />
+    <link rel="icon" href="../assets/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/site.css" />
+  </head>
+  <body data-page="plugins">
+    <header class="site-header" data-header></header>
+    <main class="site-main">
+      <section class="hero">
+        <div class="wrap">
+          <p class="kicker">Event · Paper 1.21</p>
+          <h1>QuvtyPinata</h1>
+          <p class="lede" data-lang="tr">Etkileşimli pinata partisi. Varsayılan gövde lama; can oyuncu sayısına göre şişer. Rage, boss bar, oy ve ödül tablosu config’de.</p>
+          <p class="lede" data-lang="en" hidden>Interactive pinata party. Default body is a llama; health scales with online players. Rage, boss bar, votes, and rewards live in config.</p>
+          <div class="cta-row">
+            <a class="btn primary lg" data-store="pinata" href="../fiyat.html"><span data-price="pinata"></span></a>
+            <a class="btn ghost lg" href="../belgeler.html">Docs</a>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap grid">
+          <div class="card">
+            <h3 data-lang="tr">Ne var</h3>
+            <h3 data-lang="en" hidden>What’s in</h3>
+            <p data-lang="tr">Spawn / here / setspawn, çoklu pinata, kaçma AI, öfke fazı, vuruş bekleme, Vault ve Votifier yumuşak bağ.</p>
+            <p data-lang="en" hidden>Spawn / here / setspawn, multiple pinatas, flee AI, rage phase, hit cooldown, soft Vault and Votifier.</p>
+          </div>
+          <div class="card">
+            <h3 data-lang="tr">Komut</h3>
+            <h3 data-lang="en" hidden>Command</h3>
+            <p><span class="cmd">/pinata</span> · qp · quvtypinata · pinataparty</p>
+            <p class="mono" style="margin-top:8px;color:var(--muted)">quvtypinata.use · .vur · .admin</p>
+          </div>
+        </div>
+        <div class="wrap prose">
+          <h2 data-lang="tr">Kurulum</h2>
+          <h2 data-lang="en" hidden>Install</h2>
+          <ol>
+            <li data-lang="tr">JAR’ı plugins’e at, restart.</li>
+            <li data-lang="en" hidden>Drop the JAR into plugins, restart.</li>
+            <li data-lang="tr">plugins/QuvtyPinata/config.yml ve lang/tr.yml · en.yml</li>
+            <li data-lang="en" hidden>plugins/QuvtyPinata/config.yml and lang/tr.yml · en.yml</li>
+            <li><span class="cmd">/pinata setspawn</span> <span data-lang="tr">sonra</span><span data-lang="en" hidden>then</span> <span class="cmd">/pinata spawn</span></li>
+          </ol>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" data-footer></footer>
+    <script src="../assets/config.js"></script>
+    <script src="../assets/site.js"></script>
+  </body>
+</html>

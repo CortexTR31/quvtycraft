@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr" data-root=".">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Destek — QuvtyCraft</title>
+    <meta name="description" content="QuvtyCraft eklenti desteği. Discord ve e-posta." />
+    <link rel="canonical" href="https://quvtycraft.com/destek.html" />
+    <link rel="icon" href="./assets/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/site.css" />
+  </head>
+  <body data-page="support">
+    <header class="site-header" data-header></header>
+    <main class="site-main">
+      <section class="hero">
+        <div class="wrap">
+          <p class="kicker">Support</p>
+          <h1 data-lang="tr">Takılınca yaz.</h1>
+          <h1 data-lang="en" hidden>Write when it breaks.</h1>
+          <p class="lede" data-lang="tr">Hata için: Paper sürümü, eklenti sürümü, latest.log parçası, config’de ne değiştirdiğin. “Çalışmıyor” yetmez.</p>
+          <p class="lede" data-lang="en" hidden>For bugs: Paper version, plugin version, a slice of latest.log, what you changed in config. “It doesn’t work” is not enough.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap grid">
+          <div class="card">
+            <h3>Discord</h3>
+            <p data-lang="tr">Lisans doğrulama ve hızlı cevap. Davet linkini config.js → discord alanına yaz.</p>
+            <p data-lang="en" hidden>License checks and faster replies. Put the invite in config.js → discord.</p>
+            <p style="margin-top: 16px"><a class="btn primary" data-discord href="./destek.html">Discord</a></p>
+          </div>
+          <div class="card">
+            <h3>E-posta</h3>
+            <p data-lang="tr">Domain bağlanınca destek@quvtycraft.com. Şimdilik config.js içindeki adresi kullan.</p>
+            <p data-lang="en" hidden>After DNS: destek@quvtycraft.com. Until then, use the address in config.js.</p>
+            <p style="margin-top: 16px"><a class="btn ghost" id="mail-link" href="mailto:destek@quvtycraft.com">E-posta</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" data-footer></footer>
+    <script src="./assets/config.js"></script>
+    <script src="./assets/site.js"></script>
+    <script>
+      document.getElementById("mail-link").href = "mailto:" + (window.QUVTY.email || "destek@quvtycraft.com");
+    </script>
+  </body>
+</html>
