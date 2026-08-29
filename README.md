@@ -1,32 +1,27 @@
-# QuvtyCraft sitesi
+# PluginPaketim — QuvtyCraft
 
-Paper eklenti satış sitesi. Statik HTML — Cloudflare Pages veya Netlify’e at, domain bağla.
+Paper eklenti satış sitesi. Domain: **pluginpaketim.com.tr**
 
 Yerelde: `start.bat` → http://127.0.0.1:5173
 
-Canlı (GitHub Pages): https://cortextr31.github.io/quvtycraft/
+Şimdilik: https://cortextr31.github.io/quvtycraft/
 
-`quvtycraft.com` şu an LeaderOS. Apex’i ezme. Eklenti vitrini için Cloudflare’de `store.quvtycraft.com` CNAME → `cortextr31.github.io`, sonra bu repoya `CNAME` dosyası (`store.quvtycraft.com`) ekle.
+## DNS (Natro / Turhost / nic.tr panel)
 
-## Domain
+Apex CNAME kabul etmez. GitHub Pages için A kaydı:
 
-1. **İsim:** `quvtycraft.com` (marka). Alternatif: `quvty.dev`, `quvty.store`. Cloudflare Registrar veya Natro.
-2. **Yayın (ücretsiz):** [Cloudflare Pages](https://pages.cloudflare.com) → bu klasörü yükle veya Git bağla. Build komutu boş, çıktı klasörü `/`.
-3. **Custom domain:** Pages → Custom domains → `quvtycraft.com` ve `www`. DNS Cloudflare’deyse CNAME otomatik; değilse registrar’da Pages’in verdiği CNAME.
-4. **SSL:** Cloudflare otomatik (HTTPS).
-5. **E-posta:** `destek@quvtycraft.com` için Cloudflare Email Routing (ücretsiz, Gmail’e yönlendir).
+| Tip | Ad | Değer |
+|-----|-----|--------|
+| A | `@` | `185.199.108.153` |
+| A | `@` | `185.199.109.153` |
+| A | `@` | `185.199.110.153` |
+| A | `@` | `185.199.111.153` |
+| CNAME | `www` | `cortextr31.github.io` |
 
-Domain adı değişirse: `CNAME`, `sitemap.xml`, `robots.txt`, HTML içindeki `quvtycraft.com` canonical’ları ve `assets/config.js` → `domain`.
+SSL: GitHub otomatik (birkaç dakika–saat). E-posta: `destek@pluginpaketim.com.tr` (panelde yönlendir).
+
+`quvtycraft.com` LeaderOS’tur; bu site ona bağlanmaz.
 
 ## Satışa açınca
 
-`assets/config.js`:
-
-- `polymart` veya `builtbybit` — mağaza URL
-- `discord` — davet
-- `email` — destek adresi
-- `prices` — USD fiyatlar
-
-## Sayfalar
-
-Ana, katalog, 4 eklenti, fiyat, belgeler, destek, hakkında, kullanım / iade / gizlilik. TR/EN (sağ üst).
+`assets/config.js`: polymart / builtbybit, discord, fiyatlar.

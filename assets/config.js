@@ -1,8 +1,8 @@
 /* Satın alma ve iletişim — domain alınca ve mağaza açınca burayı doldur. */
 window.QUVTY = {
   brand: "QuvtyCraft",
-  domain: "quvtycraft.com",
-  email: "destek@quvtycraft.com",
+  domain: "pluginpaketim.com.tr",
+  email: "destek@pluginpaketim.com.tr",
   discord: "",
   polymart: "",
   builtbybit: "",

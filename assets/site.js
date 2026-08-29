@@ -133,7 +133,7 @@
     const footer = document.querySelector("[data-footer]");
     if (!footer) return;
     const year = new Date().getFullYear();
-    const mail = (window.QUVTY && window.QUVTY.email) || "destek@quvtycraft.com";
+    const mail = (window.QUVTY && window.QUVTY.email) || "destek@pluginpaketim.com.tr";
     footer.innerHTML = `
       <div class="wrap">
         <div class="foot-grid">
@@ -193,7 +193,7 @@
     form.addEventListener("submit", (e) => {
       e.preventDefault();
       const data = Object.fromEntries(new FormData(form).entries());
-      const mail = (window.QUVTY && window.QUVTY.email) || "destek@quvtycraft.com";
+      const mail = (window.QUVTY && window.QUVTY.email) || "destek@pluginpaketim.com.tr";
       const subject = "Özel eklenti: " + (data.title || "teklif");
       const body = [
         "Discord / iletisim: " + (data.contact || "-"),

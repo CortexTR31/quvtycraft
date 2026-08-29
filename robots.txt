@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://quvtycraft.com/sitemap.xml
+Sitemap: https://pluginpaketim.com.tr/sitemap.xml
